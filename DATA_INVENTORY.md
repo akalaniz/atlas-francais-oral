@@ -1,6 +1,6 @@
 # Source inventory and mapping
 
-The original local workbook was read with openpyxl without modification. All worksheet cells are retained in the authorized public source library. Google Sheets ingestion is pending authorized access or an XLSX export.
+The original local workbook was read with openpyxl without modification. All worksheet cells are retained in the authorized public source library. The requested Google workbook Fr tab was subsequently imported from the supplied XLSX export; see the Fr report below.
 
 Source SHA-256: `7d77dc8af7066f81bbc8fec7fd23070a98f512ce875f125a767922b605615686`
 
@@ -67,9 +67,9 @@ Source SHA-256: `7d77dc8af7066f81bbc8fec7fd23070a98f512ce875f125a767922b60561568
 
 ## Validation evidence
 
-Five Python ingestion tests and twelve JavaScript engine/speech tests pass. Browser QA passes all twelve routes at desktop and mobile widths, progress persistence/export/import, production scoring, assisted listening, manual oral assessment/consent, Netflix zero-discovery sessions, raw explicit-word search, themes, conversation export and mobile navigation. Speech availability and error tests use mocks; actual voice quality and microphone hardware are not certified.
+Six Python ingestion tests and twelve JavaScript engine/speech tests pass. Browser QA passes all twelve routes at desktop and mobile widths, progress persistence/export/import, production scoring, assisted listening, manual oral assessment/consent, Netflix zero-discovery sessions, raw explicit-word search, themes, conversation export and mobile navigation. Speech availability and error tests use mocks; actual voice quality and microphone hardware are not certified.
 
-GitHub deployment and Google-source reconciliation remain pending external account access.
+The public GitHub Pages site and its Fr source library were verified on 2026-12-05. The full browser QA suite also passed against the public URL.
 
 
 ## Google workbook: Fr only (2026-12-05)
@@ -87,4 +87,4 @@ Imported the user-supplied XLSX export using only the exact tab `Fr`. Other work
 - The public download `Fr - source values.csv` preserves the selected sheet's cell values, including original wording, annotations and blanks. It is a values-only extract; the original XLSX formatting remains in the supplied local file.
 - Fr has no source-ID column: IDs derive from row content and survive reordering. Edited rows receive a new identity; existing quiz IDs and browser progress are unchanged.
 
-Verification: original hash unchanged; only Fr in the imported source snapshot; public CSV matches every source data cell; six Python ingestion tests; twelve engine/speech tests; full browser QA. GitHub publication still needs verification.
+Verification: original hash unchanged; only Fr in the imported source snapshot; public CSV matches every source data cell; six Python ingestion tests; twelve engine/speech tests; full local and live-site browser QA. Published at https://akalaniz.github.io/atlas-francais-oral/.

@@ -1,10 +1,10 @@
 # Atlas du français oral
 
-A static learning laboratory for advanced spoken French, with English, Italian and Spanish comparisons. No paid API or backend is required. The deployment target is GitHub Pages at `akalaniz/atlas-francais-oral`.
+A static learning laboratory for advanced spoken French, with English, Italian and Spanish comparisons. No paid API or backend is required. Open [Atlas du français oral](https://akalaniz.github.io/atlas-francais-oral/), hosted on GitHub Pages.
 
 ## Current build
 
-The supplied workbook has been inspected across all 15 worksheets. It produces 1,437 structured cards, of which 316 are reviewed and enabled for practice, plus an unchanged source library containing 1,722 candidates and 5,482 raw OneNote records. The Google workbook’s **Fr tab is imported** from the authorized XLSX export: 2,847 rows, contributing 2,845 canonical reference entries. Only Fr is included; its cell values are downloadable as CSV. Deployment is not established by this README; verify a successful Pages run and live URL.
+The supplied workbook has been inspected across all 15 worksheets. It produces 1,437 structured cards, of which 316 are reviewed and enabled for practice, plus an unchanged source library containing 1,722 candidates and 5,482 raw OneNote records. The Google workbook’s **Fr tab is imported** from the authorized XLSX export: 2,847 rows, contributing 2,845 canonical reference entries. Only Fr is included; its cell values are downloadable as CSV. The live site and its Fr source library were verified on 2026-12-05, including desktop/mobile browser QA against the public URL.
 
 The owner explicitly requested publication of original notes, transcripts and spreadsheets, superseding the initial source-privacy restriction. Slang, profanity and explicit wording are preserved. The original workbook is downloadable under Corpus Search → Original source library. Unverified records remain outside the scored quiz bank. No learner progress, Netflix logs or credentials are included in the public build.
 
@@ -97,13 +97,13 @@ python scripts/browser_ci.py
 
 Browser QA uses a fresh profile, never your existing browser progress. `ATLAS_BROWSER` can select an installed Chromium executable. `ATLAS_URL` selects an already-running server when invoking `node tests/browser.mjs` directly. Automated speech tests simulate availability/errors; actual installed voice quality and microphone permissions still depend on the device.
 
-Push the complete project (excluding ignored private/work folders) to the public GitHub repository's `main` branch. In repository Settings → Pages, select GitHub Actions as the source. The included workflow validates JSON, runs ingestion/engine/browser tests and deploys **only `docs`**. No API secrets are needed for Pages. Verify the Actions deployment URL before announcing publication. The expected address is `https://akalaniz.github.io/atlas-francais-oral/` after successful deployment, not a currently verified live link.
+Push the complete project (excluding ignored private/work folders) to the public GitHub repository's `main` branch. Pages is configured to use GitHub Actions. The included workflow validates JSON, runs ingestion/engine/browser tests and deploys **only `docs`**. No API secrets are needed for Pages. Check the Actions deployment after each update. The public address is https://akalaniz.github.io/atlas-francais-oral/.
 
 Do not use a Pages theme/build step or publish the repository root. Keep project-relative asset URLs. GitHub Pages supports free hosting for public repositories within its service limits. Native speech features have no mandatory application API fees.
 
-## Remaining external dependencies
+## Source refresh and hosting
 
-Google-source import is complete for the requested Fr tab. Verified GitHub repository write/deployment access is still required to complete publication. They do not prevent using the local workbook build.
+Google-source import is complete for the requested Fr tab, using the supplied XLSX export. This is a snapshot, not automatic Google Sheets synchronization. GitHub publication is configured; updates pushed to main trigger validation and deployment. Practice progress remains in each browser and can be backed up through Settings.
 
 
 ## Refresh the Fr source
