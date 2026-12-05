@@ -1,0 +1,12 @@
+{
+  "e-c7ec0901ab1475ec": {
+    "fingerprint": "92031545d64a6110b2039b2a84eccc728a19cf3b5f8a86ab84b5748d9b5018a6",
+    "reason": "Both are neutral announcements of leaving in this card's departure context; no claim of equivalence in every use of partir.",
+    "answers": {"french": ["Je m'en vais."], "english": ["I am leaving."]}
+  },
+  "e-208b4fb3b7f916b0": {
+    "fingerprint": "1764a5e4d85ee4fcb7e05dad640909b553162db9ab7abbbfff197f2d2efa21ea",
+    "reason": "Reviewed departure-announcement alternative; preserve both canonical expressions.",
+    "answers": {"french": ["Je pars."], "english": ["I am off."]}
+  }
+}

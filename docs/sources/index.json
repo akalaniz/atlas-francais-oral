@@ -1,0 +1,13 @@
+{
+  "publication": "Original sources published at the owner’s explicit request. Unverified material is reference only, not the quiz bank.",
+  "workbooks": [
+    {
+      "name": "French_Huh_Corpus_V3_OneNote.xlsx",
+      "url": "./sources/primary/French_Huh_Corpus_V3_OneNote.xlsx"
+    },
+    {
+      "name": "Fr - source values.csv",
+      "url": "./sources/google-fr/Fr - source values.csv"
+    }
+  ]
+}

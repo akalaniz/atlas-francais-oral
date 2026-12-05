@@ -1,0 +1,56 @@
+[
+  {
+    "id": "e-97e1db9712e07cb5",
+    "french": "Fais comme tu veux.",
+    "english": "You do you.",
+    "scenario": "Friend is nervous about an unconventional career choice; warm voice.",
+    "force": "Support / permission",
+    "alternative": "Fais comme tu le sens.",
+    "review_status": "reviewed"
+  },
+  {
+    "id": "e-e4fd2c10f14cc845",
+    "french": "Fais comme tu veux.",
+    "english": "You do you.",
+    "scenario": "Argument about plans; clipped voice, speaker turns away.",
+    "force": "Dismissal / withdrawal",
+    "alternative": "C’est toi qui vois.",
+    "review_status": "reviewed"
+  },
+  {
+    "id": "e-17fa86cb4f2578f3",
+    "french": "Qu’est-ce que t’as ?",
+    "english": "What’s wrong?",
+    "scenario": "Friend looks distressed; gentle tone.",
+    "force": "Concern",
+    "alternative": "Ça va ?",
+    "review_status": "reviewed"
+  },
+  {
+    "id": "e-a6137cad81124fbe",
+    "french": "Qu’est-ce que t’as ?",
+    "english": "What’s your problem?",
+    "scenario": "Someone shoves past you; sharp tone.",
+    "force": "Challenge",
+    "alternative": "T’as un problème ou quoi ?",
+    "review_status": "reviewed"
+  },
+  {
+    "id": "e-08544a01ea11f053",
+    "french": "Grand bien te fasse.",
+    "english": "Good for you.",
+    "scenario": "Speaker rolls eyes after hearing a boast.",
+    "force": "Sarcasm / distance",
+    "alternative": "Tant mieux pour toi.",
+    "review_status": "reviewed"
+  },
+  {
+    "id": "e-06844f36f1b497a7",
+    "french": "À un de ces quatre !",
+    "english": "See you around!",
+    "scenario": "Friends part without a planned date.",
+    "force": "Friendly, indefinite future contact",
+    "alternative": "À la prochaine !",
+    "review_status": "reviewed"
+  }
+]

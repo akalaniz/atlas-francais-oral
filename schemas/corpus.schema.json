@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "expressions",
+    "aliases"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kept",
+          "alias"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "kept": {
+            "type": "string"
+          },
+          "alias": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "expressions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "french",
+          "english",
+          "italian",
+          "spanish",
+          "portuguese",
+          "core_chunk",
+          "semantic_cluster_ids",
+          "communicative_intent",
+          "register",
+          "pragmatic_meaning",
+          "emotional_tone",
+          "social_context",
+          "example_sentence",
+          "example_translation",
+          "learning_tier",
+          "source_type",
+          "review_status",
+          "related_expression_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^e-[0-9a-f]{16}$"
+          },
+          "french": {
+            "type": "string",
+            "minLength": 1
+          },
+          "english": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "italian": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "spanish": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "portuguese": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "core_chunk": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "semantic_cluster_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "communicative_intent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "register": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pragmatic_meaning": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "emotional_tone": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "social_context": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "example_sentence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "example_translation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "learning_tier": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "source_type": {
+            "enum": [
+              "user_discovered",
+              "generated",
+              "unknown"
+            ]
+          },
+          "review_status": {
+            "const": "reviewed"
+          },
+          "related_expression_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "accepted_answers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "french": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "english": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "italian": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "spanish": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

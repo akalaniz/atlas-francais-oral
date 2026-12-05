@@ -1,0 +1,9 @@
+/private_sources/
+/private_build/
+/work/
+/*.xlsx
+__pycache__/
+*.pyc
+node_modules/
+.env*
+*.log

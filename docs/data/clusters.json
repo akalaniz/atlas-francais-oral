@@ -1,0 +1,617 @@
+[
+  {
+    "id": "C01",
+    "name": "Announce departure",
+    "axis": "intent"
+  },
+  {
+    "id": "C02",
+    "name": "Say goodbye / future contact",
+    "axis": "intent"
+  },
+  {
+    "id": "C03",
+    "name": "Challenge behavior / ask what is wrong",
+    "axis": "intent"
+  },
+  {
+    "id": "C04",
+    "name": "Indifference / autonomy",
+    "axis": "intent"
+  },
+  {
+    "id": "C05",
+    "name": "Disbelief / detect inconsistency",
+    "axis": "intent"
+  },
+  {
+    "id": "C06",
+    "name": "Annoyance / set boundaries",
+    "axis": "intent"
+  },
+  {
+    "id": "C07",
+    "name": "Greet / initiate contact",
+    "axis": "intent"
+  },
+  {
+    "id": "C08",
+    "name": "Introduce / make small talk",
+    "axis": "intent"
+  },
+  {
+    "id": "C09",
+    "name": "Invite / accept / decline",
+    "axis": "intent"
+  },
+  {
+    "id": "C10",
+    "name": "Arrange / reschedule",
+    "axis": "intent"
+  },
+  {
+    "id": "C11",
+    "name": "Ask for clarification",
+    "axis": "intent"
+  },
+  {
+    "id": "C12",
+    "name": "Repair misunderstanding",
+    "axis": "intent"
+  },
+  {
+    "id": "C13",
+    "name": "Agree / endorse",
+    "axis": "intent"
+  },
+  {
+    "id": "C14",
+    "name": "Disagree politely",
+    "axis": "intent"
+  },
+  {
+    "id": "C15",
+    "name": "Concede / compromise",
+    "axis": "intent"
+  },
+  {
+    "id": "C16",
+    "name": "Express uncertainty",
+    "axis": "intent"
+  },
+  {
+    "id": "C17",
+    "name": "Express surprise / delight",
+    "axis": "intent"
+  },
+  {
+    "id": "C18",
+    "name": "Compliment / congratulate",
+    "axis": "intent"
+  },
+  {
+    "id": "C19",
+    "name": "Tease / banter",
+    "axis": "intent"
+  },
+  {
+    "id": "C20",
+    "name": "Flirt / express attraction",
+    "axis": "intent"
+  },
+  {
+    "id": "C21",
+    "name": "Reject / break up",
+    "axis": "intent"
+  },
+  {
+    "id": "C22",
+    "name": "Apologize / forgive",
+    "axis": "intent"
+  },
+  {
+    "id": "C23",
+    "name": "Comfort / sympathize",
+    "axis": "intent"
+  },
+  {
+    "id": "C24",
+    "name": "Complain / vent",
+    "axis": "intent"
+  },
+  {
+    "id": "C25",
+    "name": "Warn / threaten",
+    "axis": "intent"
+  },
+  {
+    "id": "C26",
+    "name": "Reprimand / discipline",
+    "axis": "intent"
+  },
+  {
+    "id": "C27",
+    "name": "Defy / resist",
+    "axis": "intent"
+  },
+  {
+    "id": "C28",
+    "name": "Negotiate / bargain",
+    "axis": "intent"
+  },
+  {
+    "id": "C29",
+    "name": "Ask favors / offer help",
+    "axis": "intent"
+  },
+  {
+    "id": "C30",
+    "name": "Express gratitude",
+    "axis": "intent"
+  },
+  {
+    "id": "C31",
+    "name": "Reassure / encourage",
+    "axis": "intent"
+  },
+  {
+    "id": "C32",
+    "name": "Express regret / shame",
+    "axis": "intent"
+  },
+  {
+    "id": "C33",
+    "name": "Express jealousy / suspicion",
+    "axis": "intent"
+  },
+  {
+    "id": "C34",
+    "name": "Tell stories / sequence events",
+    "axis": "intent"
+  },
+  {
+    "id": "C35",
+    "name": "Interrupt / regain floor",
+    "axis": "intent"
+  },
+  {
+    "id": "C36",
+    "name": "Change subject / close topic",
+    "axis": "intent"
+  },
+  {
+    "id": "C37",
+    "name": "Hesitate / buy time",
+    "axis": "intent"
+  },
+  {
+    "id": "C38",
+    "name": "Express urgency / delay",
+    "axis": "intent"
+  },
+  {
+    "id": "C39",
+    "name": "Evaluate / criticize",
+    "axis": "intent"
+  },
+  {
+    "id": "C40",
+    "name": "Express fatigue / boredom",
+    "axis": "intent"
+  },
+  {
+    "id": "C41",
+    "name": "Express hope / fear",
+    "axis": "intent"
+  },
+  {
+    "id": "C42",
+    "name": "Discuss practical problems",
+    "axis": "intent"
+  },
+  {
+    "id": "C43",
+    "name": "Ask directions / service requests",
+    "axis": "intent"
+  },
+  {
+    "id": "C44",
+    "name": "Discuss health / discomfort",
+    "axis": "intent"
+  },
+  {
+    "id": "C45",
+    "name": "Express humor / irony",
+    "axis": "intent"
+  },
+  {
+    "id": "C46",
+    "name": "React to bad news",
+    "axis": "intent"
+  },
+  {
+    "id": "c-e14fdb0aaca66f6a",
+    "name": "Prendre",
+    "axis": "construction"
+  },
+  {
+    "id": "c-4a989c86aa984f04",
+    "name": "Mettre",
+    "axis": "construction"
+  },
+  {
+    "id": "c-610a7928f9ebab13",
+    "name": "Faire",
+    "axis": "construction"
+  },
+  {
+    "id": "c-841c73f40f473cdd",
+    "name": "Tenir",
+    "axis": "construction"
+  },
+  {
+    "id": "c-848a653547c7f46c",
+    "name": "Rendre",
+    "axis": "construction"
+  },
+  {
+    "id": "c-edeebcc2ed432f02",
+    "name": "Passer",
+    "axis": "construction"
+  },
+  {
+    "id": "c-da483f8512ea9319",
+    "name": "Avoir",
+    "axis": "construction"
+  },
+  {
+    "id": "c-3b2ece045053230f",
+    "name": "Donner",
+    "axis": "construction"
+  },
+  {
+    "id": "c-7ae6fad2f171c953",
+    "name": "En, y, ça",
+    "axis": "construction"
+  },
+  {
+    "id": "c-e8fe6801ce22852d",
+    "name": "Other constructions",
+    "axis": "construction"
+  },
+  {
+    "id": "c-a34df82fca04df46",
+    "name": "Pronouns, reactions & cognition",
+    "axis": "category"
+  },
+  {
+    "id": "c-ea7872e30c6ca1cf",
+    "name": "High-value prendre constructions",
+    "axis": "category"
+  },
+  {
+    "id": "c-10e9ae8abc29e1d6",
+    "name": "Mettre, remettre & faire constructions",
+    "axis": "category"
+  },
+  {
+    "id": "c-46a4859655df3584",
+    "name": "Faire & passer constructions",
+    "axis": "category"
+  },
+  {
+    "id": "c-e894a6cc0483e703",
+    "name": "Tenir, rendre & laisser constructions",
+    "axis": "category"
+  },
+  {
+    "id": "c-9543e92e7ddcfc23",
+    "name": "Avoir & donner constructions",
+    "axis": "category"
+  },
+  {
+    "id": "c-ae5e71349a90ead7",
+    "name": "Work, effort & everyday slang",
+    "axis": "category"
+  },
+  {
+    "id": "c-14e4714eb4114d19",
+    "name": "Discourse markers & connective chunks",
+    "axis": "category"
+  },
+  {
+    "id": "c-140b8c14de2aa390",
+    "name": "Time, sequence & frequency chunks",
+    "axis": "category"
+  },
+  {
+    "id": "c-8d7e7212dced44f7",
+    "name": "Evaluation, possibility & problem framing",
+    "axis": "category"
+  },
+  {
+    "id": "c-72bffccd4741cdcd",
+    "name": "Departure",
+    "axis": "intent"
+  },
+  {
+    "id": "c-3908c1ef91bc3b19",
+    "name": "Dismissal",
+    "axis": "intent"
+  },
+  {
+    "id": "c-1d6bbd1b87ce4c0f",
+    "name": "Urging",
+    "axis": "intent"
+  },
+  {
+    "id": "c-b91116fbf44647e8",
+    "name": "Criticism",
+    "axis": "intent"
+  },
+  {
+    "id": "c-435fb1e233cd0c76",
+    "name": "Conflict",
+    "axis": "intent"
+  },
+  {
+    "id": "c-cbfd4ad8c614b0ae",
+    "name": "Deception",
+    "axis": "intent"
+  },
+  {
+    "id": "c-66808e55a8038b4c",
+    "name": "Timing",
+    "axis": "intent"
+  },
+  {
+    "id": "c-3e79af9ff2a2420f",
+    "name": "Understanding",
+    "axis": "intent"
+  },
+  {
+    "id": "c-fac3037c5a226e73",
+    "name": "Surprise / suspicion",
+    "axis": "intent"
+  },
+  {
+    "id": "c-5213d68edca6b49b",
+    "name": "Taking a chance",
+    "axis": "intent"
+  },
+  {
+    "id": "c-f01d598f1e8864d7",
+    "name": "Money / hardship",
+    "axis": "intent"
+  },
+  {
+    "id": "c-2dad636c3c7bf6fa",
+    "name": "Disbelief / confrontation",
+    "axis": "intent"
+  },
+  {
+    "id": "c-2772be9c8c53c29a",
+    "name": "Annoyance",
+    "axis": "intent"
+  },
+  {
+    "id": "c-3036add67f17ed2c",
+    "name": "Boredom",
+    "axis": "intent"
+  },
+  {
+    "id": "c-c5dd766e8c56bbfe",
+    "name": "Admitting error",
+    "axis": "intent"
+  },
+  {
+    "id": "c-a9b3cc8936f8aab9",
+    "name": "Reassurance",
+    "axis": "intent"
+  },
+  {
+    "id": "c-cd0febf77a3dae44",
+    "name": "Hunger",
+    "axis": "intent"
+  },
+  {
+    "id": "c-8d8d3b5aa61f2d63",
+    "name": "Eating",
+    "axis": "intent"
+  },
+  {
+    "id": "c-ccad8014df346cfb",
+    "name": "Attraction",
+    "axis": "intent"
+  },
+  {
+    "id": "c-11d35feecaf5b968",
+    "name": "Rejection",
+    "axis": "intent"
+  },
+  {
+    "id": "c-1dcb93f9b7a76781",
+    "name": "Impossibility",
+    "axis": "intent"
+  },
+  {
+    "id": "c-2eea400b1c9ed255",
+    "name": "Enjoyment",
+    "axis": "intent"
+  },
+  {
+    "id": "c-6af4997ee9abc785",
+    "name": "Giving up",
+    "axis": "intent"
+  },
+  {
+    "id": "c-e3cfdcaf08dd097a",
+    "name": "Surprise",
+    "axis": "intent"
+  },
+  {
+    "id": "c-c431359f3ccdceab",
+    "name": "Fatigue",
+    "axis": "intent"
+  },
+  {
+    "id": "c-a633bb3ef6a0c5be",
+    "name": "Sleep",
+    "axis": "intent"
+  },
+  {
+    "id": "c-f2b817b186282e3c",
+    "name": "Difficulty",
+    "axis": "intent"
+  },
+  {
+    "id": "c-3d170501c7eb3012",
+    "name": "Courage",
+    "axis": "intent"
+  },
+  {
+    "id": "c-a94bd230705e9875",
+    "name": "Temperature",
+    "axis": "intent"
+  },
+  {
+    "id": "c-7bd47b6f91601b01",
+    "name": "Completion",
+    "axis": "intent"
+  },
+  {
+    "id": "c-7fcaf7baa9e52b19",
+    "name": "Scheduling",
+    "axis": "intent"
+  },
+  {
+    "id": "c-bb627a478afd7864",
+    "name": "Apology",
+    "axis": "intent"
+  },
+  {
+    "id": "c-31d5fbf56f8e724e",
+    "name": "Discourse / contrast",
+    "axis": "intent"
+  },
+  {
+    "id": "c-c185af5142a783c2",
+    "name": "Equivalence",
+    "axis": "intent"
+  },
+  {
+    "id": "c-9c010185cd25cdef",
+    "name": "Invitation",
+    "axis": "intent"
+  },
+  {
+    "id": "c-d31db57207fa2afd",
+    "name": "Agreement",
+    "axis": "intent"
+  },
+  {
+    "id": "c-59a920251dfb2c53",
+    "name": "Phone conversation",
+    "axis": "intent"
+  },
+  {
+    "id": "c-e3fd04c7d13bc972",
+    "name": "Boundaries",
+    "axis": "intent"
+  },
+  {
+    "id": "c-23fc57a50422efba",
+    "name": "Afterlife",
+    "axis": "intent"
+  },
+  {
+    "id": "c-472373c92d5f6d83",
+    "name": "Reprimand",
+    "axis": "intent"
+  },
+  {
+    "id": "c-0ff180d94336e46a",
+    "name": "Problem solving",
+    "axis": "intent"
+  },
+  {
+    "id": "c-89406dcca5267f38",
+    "name": "Workload",
+    "axis": "intent"
+  },
+  {
+    "id": "c-5b30c95749c5338d",
+    "name": "Fatigue / annoyance",
+    "axis": "intent"
+  },
+  {
+    "id": "c-b622116d84679ff8",
+    "name": "Desire",
+    "axis": "intent"
+  },
+  {
+    "id": "c-931f3d546fe4a8ae",
+    "name": "Suspicion",
+    "axis": "intent"
+  },
+  {
+    "id": "c-f8c12a61249c5d78",
+    "name": "Progress",
+    "axis": "intent"
+  },
+  {
+    "id": "c-5978279ebde48d0a",
+    "name": "Courtesy",
+    "axis": "intent"
+  },
+  {
+    "id": "c-92c299e611a2430b",
+    "name": "Traffic",
+    "axis": "intent"
+  },
+  {
+    "id": "c-355fa1d9d263f5a6",
+    "name": "Service encounters",
+    "axis": "intent"
+  },
+  {
+    "id": "c-55e54be3a993d9a8",
+    "name": "Everyday chores",
+    "axis": "intent"
+  },
+  {
+    "id": "c-29be184475aadb1d",
+    "name": "Solidarity",
+    "axis": "intent"
+  },
+  {
+    "id": "c-57f6bbc5f9f9b2df",
+    "name": "Duration",
+    "axis": "intent"
+  },
+  {
+    "id": "c-8d6a540fa4ae4f3d",
+    "name": "Reasoning",
+    "axis": "intent"
+  },
+  {
+    "id": "c-d24629ff07c16d4f",
+    "name": "Denial",
+    "axis": "intent"
+  },
+  {
+    "id": "c-4a0087263d668b2d",
+    "name": "Perspective",
+    "axis": "intent"
+  },
+  {
+    "id": "c-f1cd0a23e51b4f10",
+    "name": "Acceptance",
+    "axis": "intent"
+  },
+  {
+    "id": "c-47515f41af6283cc",
+    "name": "French verb notes",
+    "axis": "category"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "french": {
+        "type": "string",
+        "minLength": 1
+      },
+      "english": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scenario": {
+        "type": "string",
+        "minLength": 1
+      },
+      "force": {
+        "type": "string",
+        "minLength": 1
+      },
+      "alternative": {
+        "type": "string",
+        "minLength": 1
+      },
+      "review_status": {
+        "const": "reviewed"
+      }
+    },
+    "required": [
+      "id",
+      "french",
+      "english",
+      "scenario",
+      "force",
+      "alternative",
+      "review_status"
+    ]
+  }
+}
